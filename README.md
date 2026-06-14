@@ -20,7 +20,7 @@ Dashboard de análisis de datos extraídos desde archivos Excel con autenticaci�
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/tu-usuario/mintos-analytics.git
+git clone https://github.com/apereziba-gmail/mintos-analytics.git
 cd mintos-analytics
 ```
 

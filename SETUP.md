@@ -42,7 +42,7 @@ mintos-analytics/
 # - NO inicializar con README (ya lo tenemos)
 
 # 2. Una vez creado, notar la URL. Será algo como:
-# https://github.com/tu-usuario/mintos-analytics.git
+# https://github.com/apereziba-gmail/mintos-analytics.git
 ```
 
 ### 2. Inicializar Git Localmente y hacer Push
@@ -60,7 +60,7 @@ git add .
 git commit -m "Initial commit: Proyecto Mintos-Analytics con estructura completa"
 
 # Conectar con GitHub (reemplazar URL)
-git remote add origin https://github.com/tu-usuario/mintos-analytics.git
+git remote add origin https://github.com/apereziba-gmail/mintos-analytics.git
 
 # Cambiar branch a main (GitHub usa main por defecto)
 git branch -M main
@@ -73,7 +73,7 @@ git push -u origin main
 
 ```bash
 # Clonar (opcional, ya tienes los archivos locales)
-# git clone https://github.com/tu-usuario/mintos-analytics.git
+# git clone https://github.com/apereziba-gmail/mintos-analytics.git
 
 cd mintos-analytics
 
